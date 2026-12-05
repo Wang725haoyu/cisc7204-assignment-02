@@ -1,0 +1,18 @@
+{
+  "snapshot_date": "2026-10-25",
+  "sample_n": 14,
+  "main_street_n": 10,
+  "restaurant_n": 9,
+  "retail_n": 5,
+  "mgto_selected_page_names": 13,
+  "consumer_matched_n": 11,
+  "electronic_displayed_n": 10,
+  "not_explicit_n": 1,
+  "unresolved_n": 3,
+  "explicit_wallet_n": 8,
+  "theme_mentions": {
+    "History": 8,
+    "Transmission": 7,
+    "Innovation": 4
+  }
+}

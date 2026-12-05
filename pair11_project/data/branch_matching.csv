@@ -1,0 +1,15 @@
+﻿shop_id,shop_name,dsedt_address,consumer_match_status,consumer_codes,consumer_address,payment_display,electronic_display,wallet_display,match_note,iam_record_id,license_match,consumer_url
+S01,大龍鳳茶樓,十月初五日街127至131號,已匹配,2764,澳門十月初五街127號-137號,現金,未明示,未明示,名称及电话对应，地址范围127-131与127-137不一致；纳入并保留差异,IAM018,市政署记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=2764&lang=zh
+S02,牛記咖喱美食,十月初五日街35至37號A地下,已匹配,3306,澳門十月初五日街35-37A號地下及閣仔B-D座,現金；MPAY；豐付寶；中銀手機銀行；支付寶；微信支付；澳門通,已展示,已展示,名称与具体分店门牌对应,IAM024,市政署记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3306&lang=zh
+S03,耿記點心,巴素打爾古街十六薈I、J、L座地下,待确认,3138,"澳門美基街門牌2-C, 2-D, 2-E, 4號十六薈地下H-L",,未确认,未确认,同名且同为十六荟，但街名及单位范围I/J/L与H-L不同；暂不合并,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3138&lang=zh
+S04,康泰餐廳,澳門十月初五日街177-179號地下,已匹配,2604,澳門十月初五日街177-179A地下,現金；銀聯卡；VISA卡；MASTER卡,已展示,未明示,名称与具体分店门牌对应,,旅游局记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=2604&lang=zh
+S05,御龍海鮮火鍋,巴素打爾古街109號A、B地下至二樓,已匹配,3096,"澳門巴素打爾古街109號地下A,B, 一樓及二樓",現金；銀聯卡；中銀閃付；MPAY；豐付寶；中銀手機銀行；支付寶；微信支付；澳門通；VISA卡；MASTER卡,已展示,已展示,名称与具体分店门牌对应,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3096&lang=zh
+S06,黃枝記,十月初五日街51號地下,已匹配,3122,澳門十月初五日街51號穗賢樓地下及閣樓A座,現金；聚易用,已展示,未明示,名称与具体分店门牌对应,IAM013,市政署记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3122&lang=zh
+S07,滄洲咖啡小食,十月初五日街55號A地下,已匹配,3237,澳門十月初五日街55號A,現金；MPAY；中銀手機銀行；支付寶；微信支付；澳門通,已展示,已展示,名称与具体分店门牌对应,IAM006,市政署记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3237&lang=zh
+S08,豬肚雞,十月初五日街147號A地下,已匹配,3683,澳門十月初五日街147號地下A,現金；銀聯卡；MPAY；中銀手機銀行；支付寶；微信支付；澳門通,已展示,已展示,名称与具体分店门牌对应,IAM021,市政署记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3683&lang=zh
+S09,蘭香閣,新埗頭街1號A東亞酒店,已匹配,3723,澳門新埗頭街1號A地下,現金；中銀手機銀行；支付寶；微信支付,已展示,已展示,名称与具体分店门牌对应,,旅游局记录匹配,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3723&lang=zh
+S10,十月初五餅家,十月初五日街117號地下,已匹配,2046,澳門十月初五日街117號,現金；銀聯卡；A.E.卡；支付寶；澳門通；VISA卡；MASTER卡,已展示,已展示,名称与具体分店门牌对应,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=2046&lang=zh
+S11,品芳餅家,十月初五日街80號地下,已匹配,3574,澳門十月初五日街80號地下,現金；MPAY；支付寶；微信支付；澳門通,已展示,已展示,名称与具体分店门牌对应,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3574&lang=zh
+S12,時香,皇子街27號（十月初五日街中國銀行後面）,待确认,3689,澳門快艇巷12號A地下,,未确认,未确认,皇子街27号与快艇巷12A不同；不能确认同一场所,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3689&lang=zh
+S13,喜臨門,十月初五日街38號地下,已匹配,3688,澳門十月初五街38號,現金；聚易用；MPAY；豐付寶；支付寶；微信支付；澳門通,已展示,已展示,同名同门牌，但经科局分类零售、消费者名单分类餐饮；保留两个原分类,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=3688&lang=zh
+S14,華聯發展銷售中心,十月初五日街108號地下,待确认,5771；8023,澳門十月初五街108號地下 | 澳門十月初五街108號國光大廈地下,,未确认,未确认,108号有华联5771与华联茶叶8023两条记录；无法确认唯一对应,,本轮未匹配（非无牌）,https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=5771&lang=zh | https://consumer.dsedt.gov.mo/Shop/Shop.aspx?ShopCode=8023&lang=zh

@@ -1,0 +1,20 @@
+{
+  "CISC7204-Assgn02-Pair11-RevisedProjectProposal.docx": "635244a153c28785bcda8b94938153931aecd43a485f2c4fbc316d774f978a88",
+  "CISC7204_Assignment02_Pair11_Analysis.ipynb": "5d18403084f4a8458ccbbd0a388fa51218479a846f5e98a546d1807c380c56b3",
+  "README.txt": "0a38b36b4c74efd63045e7720e7199488a7f6d92ca42ff165ec1c3218d5f9abb",
+  "analysis_summary.json": "8ff1a14b46e9aec02964f9973b3c2858359d059a01b47f296ab1c81d6c0606ea",
+  "data/branch_matching.csv": "7faa26eacb70b692ef9cc732b2bff11ebceaf73fd2d4baaedc9611fca8c2e71e",
+  "data/category_theme.csv": "38972c6479ca2d87323fbc82df29d0df2259066614f5b5cc5f86877679ba918d",
+  "data/shops_analysis.csv": "8f0024a14883cac0bb638fc1fa463f70654bd408d66abdf927836f993874405f",
+  "data/source1_dsedt.csv": "325037c0c4a6e21f64280ace0b1ee73bad48204f8789629c9af32206761da4bc",
+  "data/source2_mgto.csv": "fea472b2c57b974165bc215d3192ef4a2fd92bce1055a757a2c932bb2ba129b5",
+  "data/source2_mgto_full_titles.csv": "518aaac6cd6ac3d937fcffaf8cd6bd178bd41a3785cafdc6cebaeee0706882fc",
+  "data/source3_iam.csv": "66cc52db25f60782cc6a2cafe46ad8eae506365c522814943c98817197d1b2ab",
+  "data/source4_consumer_candidates.csv": "03872803258a7d8d9604e31526ea31170ad79c1443f78c342378a39a994831b2",
+  "data/source5_dst.csv": "f3cad5a334143abd1cca848f63d5b5b7ddd565d31b31079afecfb30bf82c5317",
+  "figures/Figure01_business_and_culture.png": "e8d97ad5eed55fa1caebc1e94d4aca0e36913336389a2406ed632c918314828e",
+  "figures/Figure02_inclusion_and_payment_display.png": "8f3a8cf18abc30542834491434213dce8bd7f084e93ec86f96d14e99ab889a17",
+  "figures/Figure03_record_level_matrix.png": "a8ca344ee9a7614425db6b0b297c385aa1807da65e9a6bb103748cfcacaeabbc",
+  "reproduce_analysis.py": "4dc50e4bc4ca265991e1d4c75076027d5b49a1751f1f120493b7a252cd79fca6",
+  "requirements.txt": "12e3d3c71d6161926b7ce4fac2ca20ff83fc55bc2721c53dd002d084c6c532db"
+}
